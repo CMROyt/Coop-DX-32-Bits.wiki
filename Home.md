@@ -13,7 +13,7 @@ pon : pkg upgrade -y
 despues de que termine pon : termux-setup-storage para darle permisos de almacenamiento
 
 pon : pkg remove libglvnd
-pkg install git wget make python getconf zip \
+pkg install git wget make python getconf zip  \
 apksigner clang binutils libglvnd-dev aapt which (si te sale con un signo de dolar en rojo cuando se compile no funcionar entonces intentalo esta que te salga asi)
 
 pon : git clone --recursive \
